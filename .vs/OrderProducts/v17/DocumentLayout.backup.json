@@ -1,0 +1,653 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\successresponsiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\successresponsiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\responsiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\responsiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\productvms\\updateproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\productvms\\updateproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\productvms\\productvmprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\productvms\\productvmprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\productvms\\getproductbyidvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\productvms\\getproductbyidvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\productvms\\getallproductsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\productvms\\getallproductsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\productvms\\deleteproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\productvms\\deleteproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\viewmodels\\productvms\\addproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:viewmodels\\productvms\\addproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\service\\generalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:service\\generalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\productdtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\productdtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\productdtos\\deleteproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\productdtos\\deleteproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\productdtos\\getallprodutsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\productdtos\\getallprodutsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\productdtos\\addproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\productdtos\\addproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\updateorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\updateorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\productinorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\productinorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\orderdtoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\orderdtoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\getorderbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\getorderbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\getallordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\getallordersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\deleteorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\deleteorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\orderdtos\\addorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\orderdtos\\addorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\idtos\\iupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\idtos\\iupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\idtos\\igetbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\idtos\\igetbyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\idtos\\igetbyidwithtracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\idtos\\igetbyidwithtracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\idtos\\igetalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\idtos\\igetalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\idtos\\ideletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\idtos\\ideletedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\dtos\\idtos\\iadddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:dtos\\idtos\\iadddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|d:\\upskilling\\task1 jsb\\orderproducts\\repository\\generalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9AC2F3E-A33E-4926-86CE-1C2A0AAEF27D}|OrderProducts.csproj|solutionrelative:repository\\generalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 37,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T19:55:00.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:48.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateProductVM.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\UpdateProductVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductVMS\\UpdateProductVM.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\UpdateProductVM.cs*",
+              "RelativeToolTip": "ViewModels\\ProductVMS\\UpdateProductVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:22.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductVMProfile.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\ProductVMProfile.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductVMS\\ProductVMProfile.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\ProductVMProfile.cs*",
+              "RelativeToolTip": "ViewModels\\ProductVMS\\ProductVMProfile.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:17.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetproductByIdVM.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\GetproductByIdVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductVMS\\GetproductByIdVM.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\GetproductByIdVM.cs*",
+              "RelativeToolTip": "ViewModels\\ProductVMS\\GetproductByIdVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:13.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetAllProductsVM.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\GetAllProductsVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductVMS\\GetAllProductsVM.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\GetAllProductsVM.cs*",
+              "RelativeToolTip": "ViewModels\\ProductVMS\\GetAllProductsVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:09.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeleteProductVM.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\DeleteProductVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductVMS\\DeleteProductVM.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\DeleteProductVM.cs",
+              "RelativeToolTip": "ViewModels\\ProductVMS\\DeleteProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:08.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddproductVM.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\AddproductVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductVMS\\AddproductVM.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ProductVMS\\AddproductVM.cs*",
+              "RelativeToolTip": "ViewModels\\ProductVMS\\AddproductVM.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:54:03.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResponsiveViewModel.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ResponsiveViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ResponsiveViewModel.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\ResponsiveViewModel.cs*",
+              "RelativeToolTip": "ViewModels\\ResponsiveViewModel.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:53:41.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SuccessResponsiveViewModel.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\SuccessResponsiveViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\SuccessResponsiveViewModel.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\ViewModels\\SuccessResponsiveViewModel.cs*",
+              "RelativeToolTip": "ViewModels\\SuccessResponsiveViewModel.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:53:36.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "Service\\ProductService.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Service\\ProductService.cs*",
+              "RelativeToolTip": "Service\\ProductService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:53:21.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Service\\OrderService.cs",
+              "RelativeDocumentMoniker": "Service\\OrderService.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Service\\OrderService.cs*",
+              "RelativeToolTip": "Service\\OrderService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:53:16.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GeneralService.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Service\\GeneralService.cs",
+              "RelativeDocumentMoniker": "Service\\GeneralService.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Service\\GeneralService.cs*",
+              "RelativeToolTip": "Service\\GeneralService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:53:10.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateProductDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\UpdateProductDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\productDTOS\\UpdateProductDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\UpdateProductDTO.cs*",
+              "RelativeToolTip": "DTOS\\productDTOS\\UpdateProductDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:53:00.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetAllProdutsDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\GetAllProdutsDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\productDTOS\\GetAllProdutsDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\GetAllProdutsDTO.cs*",
+              "RelativeToolTip": "DTOS\\productDTOS\\GetAllProdutsDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:52:33.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteProductDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\DeleteProductDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\productDTOS\\DeleteProductDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\DeleteProductDTO.cs*",
+              "RelativeToolTip": "DTOS\\productDTOS\\DeleteProductDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:52:27.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddProductDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\AddProductDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\productDTOS\\AddProductDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\productDTOS\\AddProductDTO.cs*",
+              "RelativeToolTip": "DTOS\\productDTOS\\AddProductDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:58.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateOrderDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\UpdateOrderDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\UpdateOrderDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\UpdateOrderDTO.cs*",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\UpdateOrderDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:51.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductInOrderDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\ProductInOrderDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\ProductInOrderDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\ProductInOrderDTO.cs",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\ProductInOrderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:48.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderDTOProfile.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\OrderDTOProfile.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\OrderDTOProfile.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\OrderDTOProfile.cs",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\OrderDTOProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:45.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetOrderByIdDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\GetOrderByIdDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\GetOrderByIdDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\GetOrderByIdDTO.cs*",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\GetOrderByIdDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:42.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetAllOrdersDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\GetAllOrdersDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\GetAllOrdersDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\GetAllOrdersDTO.cs*",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\GetAllOrdersDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:39.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeleteOrderDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\DeleteOrderDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\DeleteOrderDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\DeleteOrderDTO.cs*",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\DeleteOrderDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:34.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddOrderDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\AddOrderDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\OrderDTOS\\AddOrderDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\OrderDTOS\\AddOrderDTO.cs*",
+              "RelativeToolTip": "DTOS\\OrderDTOS\\AddOrderDTO.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:11.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUpdateDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IUpdateDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\IDTOS\\IUpdateDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IUpdateDTO.cs",
+              "RelativeToolTip": "DTOS\\IDTOS\\IUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:08.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IGetByIdDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IGetByIdDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\IDTOS\\IGetByIdDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IGetByIdDTO.cs",
+              "RelativeToolTip": "DTOS\\IDTOS\\IGetByIdDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:06.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IGetByIdWithTracking.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IGetByIdWithTracking.cs",
+              "RelativeDocumentMoniker": "DTOS\\IDTOS\\IGetByIdWithTracking.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IGetByIdWithTracking.cs",
+              "RelativeToolTip": "DTOS\\IDTOS\\IGetByIdWithTracking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:05.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IGetAllDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IGetAllDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\IDTOS\\IGetAllDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IGetAllDTO.cs",
+              "RelativeToolTip": "DTOS\\IDTOS\\IGetAllDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:04.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IDeleteDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IDeleteDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\IDTOS\\IDeleteDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IDeleteDTO.cs",
+              "RelativeToolTip": "DTOS\\IDTOS\\IDeleteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:02.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAddDTO.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IAddDTO.cs",
+              "RelativeDocumentMoniker": "DTOS\\IDTOS\\IAddDTO.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\DTOS\\IDTOS\\IAddDTO.cs",
+              "RelativeToolTip": "DTOS\\IDTOS\\IAddDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:51:00.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Context.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Data\\Context.cs",
+              "RelativeDocumentMoniker": "Data\\Context.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Data\\Context.cs*",
+              "RelativeToolTip": "Data\\Context.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:50:51.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ProductRepository.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:50:44.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Repository\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\OrderRepository.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Repository\\OrderRepository.cs",
+              "RelativeToolTip": "Repository\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:50:43.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GeneralRepository.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Repository\\GeneralRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\GeneralRepository.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Repository\\GeneralRepository.cs",
+              "RelativeToolTip": "Repository\\GeneralRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:50:41.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Controllers\\ProductController.cs*",
+              "RelativeToolTip": "Controllers\\ProductController.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:49:50.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "GlobalUsing.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\GlobalUsing.cs*",
+              "RelativeToolTip": "GlobalUsing.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:49:18.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "D:\\UpSkilling\\Task1 JSB\\OrderProducts\\Controllers\\OrderController.cs*",
+              "RelativeToolTip": "Controllers\\OrderController.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:49:07.411Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

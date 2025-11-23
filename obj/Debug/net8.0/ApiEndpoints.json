@@ -1,0 +1,271 @@
+[
+  {
+    "ContainingType": "OrderProducts.Controllers.OrderController",
+    "Method": "CanceleOrder",
+    "RelativePath": "Order/CanceleOrder",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "OrderFromRequestVM",
+        "Type": "OrderProducts.ViewModels.OrdersVMS.DeleteOrderVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.OrderController",
+    "Method": "CreateNewOrder",
+    "RelativePath": "Order/CreateNewOrder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newOrderVM",
+        "Type": "OrderProducts.ViewModels.OrdersVMS.AddOrderVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[OrderProducts.ViewModels.OrdersVMS.AddOrderVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.OrderController",
+    "Method": "GetAllOrders",
+    "RelativePath": "Order/GetAllOrders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[System.Collections.Generic.IEnumerable\u00601[[OrderProducts.ViewModels.OrdersVMS.GetAllOrdersVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.OrderController",
+    "Method": "GetOrderById",
+    "RelativePath": "Order/GetOrderById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[OrderProducts.ViewModels.OrdersVMS.GetOrderByIdVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.OrderController",
+    "Method": "UpdateOrder",
+    "RelativePath": "Order/UpdateOrder",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "OrderFromRequestVM",
+        "Type": "OrderProducts.ViewModels.OrdersVMS.UpdateOrderVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[OrderProducts.ViewModels.OrdersVMS.UpdateOrderVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.ProductController",
+    "Method": "AddNewProduct",
+    "RelativePath": "Product/AddNewProduct",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newProductVM",
+        "Type": "OrderProducts.ViewModels.ProductVMS.AddproductVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[OrderProducts.ViewModels.ProductVMS.AddproductVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.ProductController",
+    "Method": "GetProductById",
+    "RelativePath": "Product/GetProductById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[OrderProducts.ViewModels.ProductVMS.GetproductByIdVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.ProductController",
+    "Method": "GetProducts",
+    "RelativePath": "Product/GetProducts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[System.Collections.Generic.IEnumerable\u00601[[OrderProducts.ViewModels.ProductVMS.GetAllProductsVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.ProductController",
+    "Method": "RemoveProduct",
+    "RelativePath": "Product/RemoveProduct",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productFromRequest",
+        "Type": "OrderProducts.ViewModels.ProductVMS.DeleteProductVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.ProductController",
+    "Method": "UpdateProduct",
+    "RelativePath": "Product/UpdateProduct",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productFromRequestVM",
+        "Type": "OrderProducts.ViewModels.ProductVMS.UpdateProductVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OrderProducts.ViewModels.ResponsiveViewModel\u00601[[OrderProducts.ViewModels.ProductVMS.UpdateProductVM, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OrderProducts.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[OrderProducts.WeatherForecast, OrderProducts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
